@@ -22,10 +22,10 @@ Solve **720 LeetCode Problems** in **120 Days**
 
 | Difficulty | Count | Progress |
 | :--- | :---: | :--- |
-| 🟢 **Easy** | 35 | 🟩🟩🟩🟩🟩🟩🟩 |
+| 🟢 **Easy** | 36 | 🟩🟩🟩🟩🟩🟩🟩 |
 | 🟡 **Medium** | 29 | 🟨🟨🟨🟨🟨 |
 | 🔴 **Hard** | 5 | 🟥 |
-| 🏆 **Total Solved** | **69** / 720 | **9.6% Completed** |
+| 🏆 **Total Solved** | **70** / 720 | **9.7% Completed** |
 
 <!-- END_METRICS_TRACKER -->
 

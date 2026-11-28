@@ -290,6 +290,7 @@ Panic During Interviews ↓
 | [0485-max-consecutive-ones](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0496-next-greater-element-i](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
+| [0645-set-mismatch](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/0645-set-mismatch/) | Easy |
 | [0704-binary-search](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0704-binary-search/) | Easy |
 | [0705-design-hashset](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0705-design-hashset/) | Easy |
 | [0739-daily-temperatures](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Medium/0739-daily-temperatures/) | Medium |
@@ -323,6 +324,7 @@ Panic During Interviews ↓
 | [0242-valid-anagram](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0242-valid-anagram/) | Easy |
 | [0496-next-greater-element-i](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
+| [0645-set-mismatch](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/0645-set-mismatch/) | Easy |
 | [0705-design-hashset](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0705-design-hashset/) | Easy |
 | [1122-relative-sort-array](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/1122-relative-sort-array/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -455,6 +457,7 @@ Panic During Interviews ↓
 | [0242-valid-anagram](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0242-valid-anagram/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0455-assign-cookies](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0455-assign-cookies/) | Easy |
+| [0645-set-mismatch](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/0645-set-mismatch/) | Easy |
 | [0905-sort-array-by-parity](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0905-sort-array-by-parity/) | Easy |
 | [0912-sort-an-array](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Medium/0912-sort-an-array/) | Medium |
 | [1122-relative-sort-array](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/1122-relative-sort-array/) | Easy |
@@ -514,6 +517,7 @@ Panic During Interviews ↓
 | ------- | ------- |
 | [0137-single-number-ii](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Medium/0137-single-number-ii/) | Medium |
 | [0191-number-of-1-bits](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/LeetCode/Easy/0191-number-of-1-bits/) | Easy |
+| [0645-set-mismatch](https://github.com/PaulSayantan/dsa-interview-prep/tree/main/0645-set-mismatch/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |

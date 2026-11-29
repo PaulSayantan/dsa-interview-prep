@@ -11,12 +11,11 @@ class Solution {
 
         int[] answer = new int[nums.length];
         for (int i = 0; i < nums.length; i++) {
-            if (nums[i] < 1) {
+            if (nums[i] == 0) {
                 answer[i] = 0;
             } else {
                 answer[i] = freq[nums[i] - 1];
             }
-            
         }
 
         return answer;
